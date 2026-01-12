@@ -1162,8 +1162,8 @@
     open();
   };
 
-  window.addEventListener('DOMContentLoaded', () => {
-    loadRigModels();
+  window.addEventListener('DOMContentLoaded', async () => {
+    await loadRigModels();
     refreshServerMeta();
     initControls();
     connectWS();
